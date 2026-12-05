@@ -1,43 +1,43 @@
 # Mitigated IPs
 
-Requests blocked by restricted file and path WAF rules in the last 30 days: 20820 IPs, 223888 requests.
+Requests blocked by restricted file and path WAF rules in the last 30 days: 21077 IPs, 224039 requests.
 
 ## By country
 
 | Country | IPs | Requests |
 | --- | ---: | ---: |
-| United States (US) | 11377 | 25825 |
-| Singapore (SG) | 3853 | 66425 |
-| United Kingdom (GB) | 804 | 1945 |
-| Brazil (BR) | 736 | 1427 |
-| France (FR) | 549 | 4851 |
-| Germany (DE) | 510 | 5141 |
-| Belgium (BE) | 490 | 63714 |
+| United States (US) | 11584 | 26405 |
+| Singapore (SG) | 3853 | 66386 |
+| United Kingdom (GB) | 821 | 1986 |
+| Brazil (BR) | 738 | 1429 |
+| France (FR) | 559 | 4871 |
+| Germany (DE) | 518 | 4841 |
+| Belgium (BE) | 493 | 63770 |
 | Poland (PL) | 199 | 324 |
-| Ukraine (UA) | 185 | 192 |
+| Ukraine (UA) | 193 | 202 |
 | Italy (IT) | 138 | 1118 |
 | Argentina (AR) | 137 | 137 |
 | Mexico (MX) | 132 | 215 |
 | Vietnam (VN) | 126 | 126 |
-| Chile (CL) | 77 | 1819 |
-| Lithuania (LT) | 68 | 3395 |
+| Chile (CL) | 76 | 1818 |
+| Lithuania (LT) | 68 | 3401 |
 | Colombia (CO) | 66 | 66 |
 | Peru (PE) | 62 | 65 |
-| Netherlands (NL) | 60 | 8665 |
+| Netherlands (NL) | 59 | 8412 |
 | Russia (RU) | 58 | 58 |
 | Venezuela (VE) | 57 | 57 |
-| Sweden (SE) | 46 | 642 |
+| Sweden (SE) | 47 | 643 |
 | Bangladesh (BD) | 46 | 48 |
-| Bulgaria (BG) | 44 | 16704 |
+| Bulgaria (BG) | 45 | 16593 |
 | Ecuador (EC) | 40 | 43 |
-| Romania (RO) | 39 | 106 |
-| Albania (AL) | 39 | 39 |
+| Albania (AL) | 40 | 40 |
+| Romania (RO) | 39 | 101 |
 | Pakistan (PK) | 38 | 38 |
 | Canada (CA) | 37 | 921 |
-| Indonesia (ID) | 28 | 1324 |
-| Morocco (MA) | 26 | 26 |
+| Indonesia (ID) | 28 | 1471 |
+| Morocco (MA) | 27 | 27 |
 | Portugal (PT) | 26 | 26 |
-| Taiwan (TW) | 25 | 614 |
+| Taiwan (TW) | 25 | 617 |
 | Philippines (PH) | 23 | 23 |
 | Dominican Republic (DO) | 22 | 22 |
 | Tunisia (TN) | 19 | 23 |
@@ -51,15 +51,15 @@ Requests blocked by restricted file and path WAF rules in the last 30 days: 2082
 | Costa Rica (CR) | 16 | 16 |
 | Paraguay (PY) | 16 | 16 |
 | Japan (JP) | 15 | 5384 |
-| Hong Kong SAR China (HK) | 15 | 1563 |
-| India (IN) | 14 | 1301 |
+| Hong Kong SAR China (HK) | 15 | 1531 |
+| India (IN) | 14 | 1299 |
 | Thailand (TH) | 13 | 178 |
 | Slovakia (SK) | 13 | 15 |
 | Honduras (HN) | 13 | 13 |
 | Israel (IL) | 12 | 1232 |
 | Australia (AU) | 12 | 1016 |
 | South Korea (KR) | 12 | 796 |
-| Ireland (IE) | 12 | 197 |
+| Ireland (IE) | 12 | 194 |
 | Croatia (HR) | 12 | 14 |
 | Iraq (IQ) | 12 | 12 |
 | Spain (ES) | 11 | 499 |
@@ -83,32 +83,32 @@ Requests blocked by restricted file and path WAF rules in the last 30 days: 2082
 | Finland (FI) | 6 | 349 |
 | Denmark (DK) | 6 | 13 |
 | Bahrain (BH) | 6 | 8 |
+| Ethiopia (ET) | 6 | 6 |
 | Malaysia (MY) | 6 | 6 |
 | Kazakhstan (KZ) | 6 | 6 |
 | Oman (OM) | 6 | 6 |
 | Puerto Rico (PR) | 6 | 6 |
 | Qatar (QA) | 5 | 739 |
-| Ethiopia (ET) | 5 | 5 |
 | Congo - Brazzaville (CG) | 5 | 5 |
 | Estonia (EE) | 5 | 5 |
 | Kuwait (KW) | 5 | 5 |
 | Barbados (BB) | 5 | 5 |
 | Bosnia & Herzegovina (BA) | 5 | 5 |
-| China (CN) | 4 | 298 |
-| Austria (AT) | 4 | 6 |
 | Saudi Arabia (SA) | 4 | 4 |
 | Azerbaijan (AZ) | 4 | 4 |
 | Czechia (CZ) | 4 | 4 |
 | Norway (NO) | 4 | 4 |
 | Georgia (GE) | 4 | 4 |
 | Nigeria (NG) | 4 | 4 |
+| China (CN) | 3 | 150 |
+| Austria (AT) | 3 | 5 |
 | Palestinian Territories (PS) | 3 | 5 |
 | Kyrgyzstan (KG) | 3 | 5 |
 | Luxembourg (LU) | 3 | 4 |
 | North Macedonia (MK) | 3 | 3 |
 | Bahamas (BS) | 3 | 3 |
 | Lebanon (LB) | 3 | 3 |
-| Slovenia (SI) | 2 | 2137 |
+| Slovenia (SI) | 2 | 2313 |
 | Curaçao (CW) | 2 | 4 |
 | Gabon (GA) | 2 | 2 |
 | New Zealand (NZ) | 2 | 2 |
@@ -123,6 +123,7 @@ Requests blocked by restricted file and path WAF rules in the last 30 days: 2082
 | Senegal (SN) | 2 | 2 |
 | Burkina Faso (BF) | 1 | 3 |
 | Guadeloupe (GP) | 1 | 3 |
+| Iran (IR) | 1 | 1 |
 | Myanmar (Burma) (MM) | 1 | 1 |
 | Ghana (GH) | 1 | 1 |
 | Bermuda (BM) | 1 | 1 |
@@ -146,32 +147,32 @@ Requests blocked by restricted file and path WAF rules in the last 30 days: 2082
 
 | ASN | IPs | Requests |
 | --- | ---: | ---: |
-| Unknown | 16265 | 108383 |
-| AS45102 Alibaba (US) Technology Co., Ltd. | 3826 | 64995 |
-| AS212238 Datacamp Limited | 103 | 2012 |
-| AS203020 HostRoyale Technologies Pvt Ltd | 79 | 315 |
+| Unknown | 16546 | 109490 |
+| AS45102 Alibaba (US) Technology Co., Ltd. | 3826 | 64956 |
+| AS212238 Datacamp Limited | 100 | 2010 |
+| AS203020 HostRoyale Technologies Pvt Ltd | 79 | 310 |
 | AS13335 Cloudflare, Inc. | 72 | 255 |
-| AS396982 Google LLC | 62 | 20008 |
-| AS60068 Datacamp Limited | 54 | 3509 |
-| AS62874 Web2Objects LLC | 42 | 46 |
-| AS20473 The Constant Company, LLC | 39 | 209 |
-| AS55286 B2 Net Solutions Inc. | 38 | 45 |
-| AS207990 HostRoyale Technologies Pvt Ltd | 32 | 48 |
-| AS18779 EGIHosting | 27 | 28 |
-| AS14061 DigitalOcean, LLC | 19 | 162 |
-| AS218785 Tc Datacenter Limited | 14 | 1908 |
-| AS48090 Techoff Srv Limited | 12 | 14539 |
+| AS396982 Google LLC | 61 | 19575 |
+| AS60068 Datacamp Limited | 53 | 3507 |
+| AS62874 Web2Objects LLC | 39 | 43 |
+| AS20473 The Constant Company, LLC | 36 | 203 |
+| AS55286 B2 Net Solutions Inc. | 36 | 44 |
+| AS207990 HostRoyale Technologies Pvt Ltd | 30 | 45 |
+| AS18779 EGIHosting | 26 | 27 |
+| AS14061 DigitalOcean, LLC | 19 | 157 |
+| AS218785 Tc Datacenter Limited | 14 | 1914 |
+| AS48090 Techoff Srv Limited | 12 | 14380 |
 | AS203061 UAB code200 | 11 | 11 |
-| AS32934 Facebook, Inc. | 6 | 6 |
-| AS34343 Eweka Internet Services B.V. | 5 | 1521 |
-| AS132203 Tencent Building, Kejizhongyi Avenue | 5 | 1136 |
-| AS14618 Amazon.com, Inc. | 4 | 118 |
-| AS197170 TechTies Inc. | 3 | 96 |
-| AS47890 Unmanaged Ltd | 3 | 28 |
+| AS32934 Facebook, Inc. | 7 | 7 |
+| AS34343 Eweka Internet Services B.V. | 5 | 1517 |
+| AS132203 Tencent Building, Kejizhongyi Avenue | 3 | 716 |
+| AS197170 TechTies Inc. | 3 | 95 |
+| AS14618 Amazon.com, Inc. | 3 | 92 |
+| AS47890 Unmanaged Ltd | 3 | 24 |
 | AS396356 Latitude.sh | 3 | 5 |
 | AS18403 FPT Telecom Company | 3 | 3 |
 | AS16509 Amazon.com, Inc. | 2 | 296 |
-| AS216014 BestDC Limited | 2 | 48 |
+| AS216014 BestDC Limited | 2 | 67 |
 | AS16276 OVH SAS | 2 | 43 |
 | AS11878 tzulo, inc. | 2 | 30 |
 | AS403005 Blatant | 2 | 26 |
@@ -181,19 +182,18 @@ Requests blocked by restricted file and path WAF rules in the last 30 days: 2082
 | AS5391 Hrvatski Telekom d.d. | 2 | 2 |
 | AS2860 Nos Comunicacoes, S.A. | 2 | 2 |
 | AS17072 TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V. | 2 | 2 |
-| AS197769 VPS Dedicated LLC | 1 | 2136 |
-| AS208137 Feo Prest SRL | 1 | 600 |
-| AS199457 SolidCore Hosting LTD | 1 | 592 |
+| AS197769 VPS Dedicated LLC | 1 | 2312 |
+| AS208137 Feo Prest SRL | 1 | 590 |
+| AS199457 SolidCore Hosting LTD | 1 | 566 |
 | AS20326 TeraSwitch Networks Inc. | 1 | 335 |
 | AS7195 EDGEUNO S.A.S | 1 | 148 |
 | AS24940 Hetzner Online GmbH | 1 | 45 |
 | AS218751 Fontaine, LLC | 1 | 43 |
 | AS56630 Melbikomas UAB | 1 | 29 |
-| AS399979 49.3 Networking LLC | 1 | 20 |
+| AS399979 49.3 Networking LLC | 1 | 19 |
 | AS213790 Limited Network LTD | 1 | 10 |
 | AS8075 Microsoft Corporation | 1 | 8 |
 | AS150670 WLX Limited | 1 | 4 |
-| AS149440 Evoxt Sdn. Bhd. | 1 | 2 |
 | AS12874 Fastweb | 1 | 2 |
 | AS215599 Zkillu SAS | 1 | 2 |
 | AS200651 FlokiNET ehf | 1 | 1 |
@@ -247,8 +247,3 @@ Requests blocked by restricted file and path WAF rules in the last 30 days: 2082
 | AS263252 GIGASAT SERVICOS DE PROCESSAMENTOS DE DADOS LTDA | 1 | 1 |
 | AS3269 TIM | 1 | 1 |
 | AS14956 RouterHosting LLC | 1 | 1 |
-| AS12392 Orange Belgium SA | 1 | 1 |
-| AS22047 VTR BANDA ANCHA S.A. | 1 | 1 |
-| AS7713 PT Telekomunikasi Indonesia | 1 | 1 |
-| AS30722 Fastweb | 1 | 1 |
-| AS61582 ATRIX ENGENHARIA DE TELECOMUNICACOES LTDA | 1 | 1 |
