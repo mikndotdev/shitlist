@@ -1,40 +1,40 @@
 # Mitigated IPs
 
-Requests blocked by restricted file and path WAF rules in the last 30 days: 21562 IPs, 221030 requests.
+Requests blocked by restricted file and path WAF rules in the last 30 days: 21603 IPs, 221415 requests.
 
 ## By country
 
 | Country | IPs | Requests |
 | --- | ---: | ---: |
-| United States (US) | 11878 | 27362 |
-| Singapore (SG) | 3853 | 66717 |
-| United Kingdom (GB) | 838 | 2011 |
-| Brazil (BR) | 765 | 958 |
-| France (FR) | 582 | 4915 |
-| Germany (DE) | 542 | 4753 |
-| Belgium (BE) | 505 | 64099 |
-| Poland (PL) | 199 | 324 |
+| United States (US) | 11917 | 27815 |
+| Singapore (SG) | 3853 | 66520 |
+| United Kingdom (GB) | 841 | 2016 |
+| Brazil (BR) | 764 | 957 |
+| France (FR) | 583 | 4916 |
+| Germany (DE) | 542 | 4738 |
+| Belgium (BE) | 507 | 64333 |
 | Ukraine (UA) | 199 | 208 |
+| Poland (PL) | 195 | 320 |
 | Argentina (AR) | 144 | 144 |
 | Italy (IT) | 143 | 1124 |
 | Mexico (MX) | 135 | 218 |
 | Vietnam (VN) | 126 | 126 |
 | Chile (CL) | 77 | 1819 |
-| Lithuania (LT) | 73 | 3338 |
+| Lithuania (LT) | 74 | 3342 |
 | Colombia (CO) | 67 | 67 |
 | Peru (PE) | 61 | 64 |
-| Netherlands (NL) | 59 | 8444 |
+| Netherlands (NL) | 59 | 8596 |
 | Russia (RU) | 59 | 59 |
 | Venezuela (VE) | 59 | 59 |
 | Bangladesh (BD) | 52 | 54 |
 | Sweden (SE) | 50 | 890 |
-| Bulgaria (BG) | 47 | 12396 |
+| Bulgaria (BG) | 46 | 12381 |
 | Pakistan (PK) | 43 | 43 |
+| Albania (AL) | 42 | 43 |
 | Ecuador (EC) | 41 | 44 |
-| Albania (AL) | 41 | 41 |
-| Romania (RO) | 39 | 98 |
+| Romania (RO) | 39 | 91 |
 | Canada (CA) | 37 | 921 |
-| Indonesia (ID) | 28 | 1225 |
+| Indonesia (ID) | 28 | 1222 |
 | Morocco (MA) | 28 | 28 |
 | Taiwan (TW) | 26 | 619 |
 | Portugal (PT) | 26 | 26 |
@@ -52,16 +52,16 @@ Requests blocked by restricted file and path WAF rules in the last 30 days: 2156
 | Hungary (HU) | 17 | 19 |
 | Costa Rica (CR) | 16 | 16 |
 | Japan (JP) | 15 | 5384 |
-| Hong Kong SAR China (HK) | 15 | 1548 |
+| Hong Kong SAR China (HK) | 15 | 1538 |
 | Thailand (TH) | 15 | 180 |
 | Iraq (IQ) | 14 | 14 |
 | Spain (ES) | 13 | 745 |
 | Slovakia (SK) | 13 | 15 |
 | Honduras (HN) | 13 | 13 |
-| Israel (IL) | 12 | 1232 |
 | South Korea (KR) | 12 | 796 |
 | Ireland (IE) | 12 | 188 |
 | Croatia (HR) | 12 | 14 |
+| Israel (IL) | 11 | 987 |
 | Australia (AU) | 11 | 771 |
 | Greece (GR) | 11 | 13 |
 | Switzerland (CH) | 10 | 1478 |
@@ -77,12 +77,12 @@ Requests blocked by restricted file and path WAF rules in the last 30 days: 2156
 | Uzbekistan (UZ) | 9 | 9 |
 | Ethiopia (ET) | 8 | 8 |
 | Kenya (KE) | 8 | 8 |
+| Finland (FI) | 7 | 379 |
 | El Salvador (SV) | 7 | 9 |
 | Nicaragua (NI) | 7 | 9 |
 | Kosovo (XK) | 7 | 9 |
 | Nepal (NP) | 7 | 7 |
 | Guatemala (GT) | 7 | 7 |
-| Finland (FI) | 6 | 348 |
 | Denmark (DK) | 6 | 13 |
 | Bahrain (BH) | 6 | 8 |
 | Kazakhstan (KZ) | 6 | 6 |
@@ -146,50 +146,49 @@ Requests blocked by restricted file and path WAF rules in the last 30 days: 2156
 
 | ASN | IPs | Requests |
 | --- | ---: | ---: |
-| Unknown | 17066 | 112092 |
-| AS45102 Alibaba (US) Technology Co., Ltd. | 3826 | 65532 |
-| AS212238 Datacamp Limited | 96 | 2007 |
+| Unknown | 17134 | 113181 |
+| AS45102 Alibaba (US) Technology Co., Ltd. | 3826 | 65335 |
+| AS212238 Datacamp Limited | 90 | 1982 |
 | AS203020 HostRoyale Technologies Pvt Ltd | 81 | 307 |
-| AS13335 Cloudflare, Inc. | 72 | 255 |
-| AS396982 Google LLC | 56 | 18187 |
-| AS60068 Datacamp Limited | 52 | 3503 |
-| AS62874 Web2Objects LLC | 35 | 39 |
-| AS20473 The Constant Company, LLC | 34 | 203 |
-| AS55286 B2 Net Solutions Inc. | 31 | 36 |
-| AS207990 HostRoyale Technologies Pvt Ltd | 28 | 43 |
-| AS18779 EGIHosting | 23 | 24 |
+| AS13335 Cloudflare, Inc. | 68 | 251 |
+| AS396982 Google LLC | 53 | 17921 |
+| AS60068 Datacamp Limited | 52 | 3502 |
+| AS62874 Web2Objects LLC | 34 | 38 |
+| AS20473 The Constant Company, LLC | 33 | 203 |
+| AS55286 B2 Net Solutions Inc. | 29 | 34 |
+| AS207990 HostRoyale Technologies Pvt Ltd | 27 | 42 |
+| AS18779 EGIHosting | 22 | 24 |
 | AS14061 DigitalOcean, LLC | 18 | 152 |
-| AS218785 Tc Datacenter Limited | 14 | 1820 |
-| AS48090 Techoff Srv Limited | 12 | 9767 |
+| AS218785 Tc Datacenter Limited | 14 | 1822 |
+| AS48090 Techoff Srv Limited | 12 | 9766 |
 | AS203061 UAB code200 | 10 | 10 |
-| AS32934 Facebook, Inc. | 7 | 7 |
-| AS34343 Eweka Internet Services B.V. | 5 | 1513 |
+| AS34343 Eweka Internet Services B.V. | 5 | 1511 |
+| AS32934 Facebook, Inc. | 4 | 4 |
 | AS132203 Tencent Building, Kejizhongyi Avenue | 3 | 568 |
 | AS197170 TechTies Inc. | 3 | 95 |
-| AS47890 Unmanaged Ltd | 3 | 21 |
-| AS396356 Latitude.sh | 3 | 4 |
+| AS47890 Unmanaged Ltd | 3 | 14 |
 | AS18403 FPT Telecom Company | 3 | 3 |
-| AS16509 Amazon.com, Inc. | 2 | 296 |
 | AS7195 EDGEUNO S.A.S | 2 | 170 |
 | AS14618 Amazon.com, Inc. | 2 | 89 |
 | AS216014 BestDC Limited | 2 | 67 |
 | AS16276 OVH SAS | 2 | 43 |
 | AS403005 Blatant | 2 | 26 |
-| AS31898 Oracle Corporation | 2 | 16 |
+| AS396356 Latitude.sh | 2 | 2 |
 | AS12389 Rostelecom | 2 | 2 |
 | AS8708 Digi Romania S.A. | 2 | 2 |
 | AS5391 Hrvatski Telekom d.d. | 2 | 2 |
 | AS2860 Nos Comunicacoes, S.A. | 2 | 2 |
 | AS17072 TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V. | 2 | 2 |
 | AS197769 VPS Dedicated LLC | 1 | 2314 |
-| AS208137 Feo Prest SRL | 1 | 655 |
-| AS199457 SolidCore Hosting LTD | 1 | 578 |
+| AS208137 Feo Prest SRL | 1 | 660 |
+| AS199457 SolidCore Hosting LTD | 1 | 569 |
 | AS20326 TeraSwitch Networks Inc. | 1 | 335 |
+| AS16509 Amazon.com, Inc. | 1 | 148 |
 | AS24940 Hetzner Online GmbH | 1 | 45 |
 | AS218751 Fontaine, LLC | 1 | 43 |
-| AS56630 Melbikomas UAB | 1 | 40 |
 | AS11878 tzulo, inc. | 1 | 27 |
 | AS399979 49.3 Networking LLC | 1 | 19 |
+| AS31898 Oracle Corporation | 1 | 15 |
 | AS213790 Limited Network LTD | 1 | 10 |
 | AS8075 Microsoft Corporation | 1 | 8 |
 | AS150670 WLX Limited | 1 | 4 |
@@ -237,4 +236,3 @@ Requests blocked by restricted file and path WAF rules in the last 30 days: 2156
 | AS6697 Republican Unitary Telecommunication Enterprise Beltelecom | 1 | 1 |
 | AS12301 One Hungary Ltd. | 1 | 1 |
 | AS202870 Dimensione S.r.l. | 1 | 1 |
-| AS199702 VIM TV LTD | 1 | 1 |
