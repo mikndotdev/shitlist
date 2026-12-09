@@ -1,213 +1,222 @@
 # Mitigated IPs
 
-Requests blocked by restricted file and path WAF rules in the last 30 days: 27813 IPs, 229115 requests.
+Requests blocked by restricted file and path WAF rules in the last 30 days: 39069 IPs, 242783 requests.
 
 ## By country
 
 | Country | IPs | Requests |
 | --- | ---: | ---: |
-| United States (US) | 13018 | 29672 |
-| Singapore (SG) | 3858 | 63890 |
-| Brazil (BR) | 1722 | 2799 |
-| United Kingdom (GB) | 929 | 2103 |
-| France (FR) | 647 | 5349 |
-| Germany (DE) | 593 | 4224 |
-| Belgium (BE) | 537 | 68979 |
-| Bangladesh (BD) | 516 | 523 |
-| Argentina (AR) | 393 | 394 |
-| Pakistan (PK) | 358 | 361 |
-| Ukraine (UA) | 274 | 287 |
-| Mexico (MX) | 252 | 336 |
-| India (IN) | 243 | 1547 |
-| Venezuela (VE) | 224 | 225 |
-| Colombia (CO) | 209 | 209 |
-| Türkiye (TR) | 196 | 196 |
-| Iraq (IQ) | 188 | 190 |
-| Poland (PL) | 181 | 310 |
-| Italy (IT) | 156 | 1139 |
-| Vietnam (VN) | 146 | 146 |
-| Morocco (MA) | 131 | 131 |
-| Chile (CL) | 127 | 1625 |
-| South Africa (ZA) | 127 | 127 |
-| Russia (RU) | 123 | 123 |
-| Indonesia (ID) | 112 | 1554 |
-| Uzbekistan (UZ) | 111 | 115 |
-| Peru (PE) | 105 | 108 |
-| Ecuador (EC) | 99 | 102 |
-| Philippines (PH) | 94 | 94 |
-| Lithuania (LT) | 77 | 3511 |
-| Tunisia (TN) | 73 | 78 |
-| Malaysia (MY) | 71 | 71 |
-| Albania (AL) | 69 | 72 |
-| Kazakhstan (KZ) | 64 | 64 |
-| Kenya (KE) | 63 | 64 |
-| Netherlands (NL) | 61 | 8955 |
-| Taiwan (TW) | 61 | 661 |
-| Paraguay (PY) | 61 | 62 |
-| United Arab Emirates (AE) | 59 | 74 |
-| Sweden (SE) | 54 | 893 |
-| Bulgaria (BG) | 53 | 11770 |
-| Canada (CA) | 53 | 916 |
-| Jamaica (JM) | 52 | 53 |
-| Ethiopia (ET) | 51 | 51 |
-| Algeria (DZ) | 47 | 47 |
-| Panama (PA) | 43 | 49 |
-| Bolivia (BO) | 43 | 45 |
-| Dominican Republic (DO) | 43 | 43 |
-| Costa Rica (CR) | 41 | 41 |
-| Saudi Arabia (SA) | 38 | 38 |
-| Romania (RO) | 37 | 78 |
-| Azerbaijan (AZ) | 35 | 35 |
-| Thailand (TH) | 34 | 199 |
-| Egypt (EG) | 34 | 34 |
-| Belarus (BY) | 33 | 33 |
-| Jordan (JO) | 30 | 33 |
-| Uruguay (UY) | 28 | 28 |
-| Kuwait (KW) | 27 | 27 |
-| Portugal (PT) | 26 | 26 |
-| Palestinian Territories (PS) | 25 | 28 |
-| Oman (OM) | 25 | 25 |
-| Israel (IL) | 24 | 1245 |
-| Serbia (RS) | 24 | 27 |
-| Nepal (NP) | 24 | 24 |
-| Kyrgyzstan (KG) | 23 | 25 |
-| Spain (ES) | 21 | 753 |
-| Honduras (HN) | 21 | 22 |
-| Australia (AU) | 18 | 778 |
-| Nicaragua (NI) | 18 | 20 |
-| Hungary (HU) | 18 | 20 |
-| Georgia (GE) | 18 | 18 |
-| Guatemala (GT) | 18 | 18 |
-| Japan (JP) | 17 | 3700 |
-| Hong Kong SAR China (HK) | 17 | 1526 |
-| Nigeria (NG) | 17 | 17 |
-| El Salvador (SV) | 15 | 18 |
-| Ireland (IE) | 13 | 181 |
-| Trinidad & Tobago (TT) | 13 | 17 |
-| Greece (GR) | 13 | 15 |
-| Slovakia (SK) | 13 | 15 |
-| Lebanon (LB) | 13 | 13 |
-| South Korea (KR) | 12 | 796 |
-| Syria (SY) | 12 | 12 |
-| Moldova (MD) | 11 | 16 |
-| Kosovo (XK) | 11 | 13 |
+| United States (US) | 14960 | 33277 |
+| Singapore (SG) | 3862 | 63879 |
+| Brazil (BR) | 3308 | 4394 |
+| Bangladesh (BD) | 1349 | 1394 |
+| United Kingdom (GB) | 1102 | 2337 |
+| Pakistan (PK) | 948 | 961 |
+| Argentina (AR) | 811 | 817 |
+| France (FR) | 772 | 5506 |
+| Germany (DE) | 708 | 4223 |
+| Iraq (IQ) | 665 | 676 |
+| Türkiye (TR) | 648 | 654 |
+| India (IN) | 628 | 2841 |
+| Belgium (BE) | 619 | 69791 |
+| Venezuela (VE) | 432 | 435 |
+| Ukraine (UA) | 427 | 450 |
+| Colombia (CO) | 413 | 414 |
+| Mexico (MX) | 369 | 454 |
+| Morocco (MA) | 323 | 323 |
+| South Africa (ZA) | 283 | 283 |
+| Uzbekistan (UZ) | 275 | 293 |
+| Russia (RU) | 265 | 265 |
+| Indonesia (ID) | 245 | 1690 |
+| Kenya (KE) | 228 | 236 |
+| Chile (CL) | 203 | 1701 |
+| Poland (PL) | 203 | 327 |
+| Vietnam (VN) | 191 | 191 |
+| Italy (IT) | 185 | 690 |
+| Tunisia (TN) | 185 | 191 |
+| Kazakhstan (KZ) | 182 | 182 |
+| Ecuador (EC) | 177 | 181 |
+| Philippines (PH) | 170 | 170 |
+| Azerbaijan (AZ) | 159 | 160 |
+| Algeria (DZ) | 150 | 150 |
+| United Arab Emirates (AE) | 145 | 160 |
+| Peru (PE) | 143 | 147 |
+| Ethiopia (ET) | 142 | 142 |
+| Malaysia (MY) | 136 | 136 |
+| Saudi Arabia (SA) | 131 | 131 |
+| Albania (AL) | 128 | 132 |
+| Paraguay (PY) | 116 | 118 |
+| Egypt (EG) | 110 | 110 |
+| Taiwan (TW) | 93 | 693 |
+| Lithuania (LT) | 90 | 3460 |
+| Thailand (TH) | 88 | 253 |
+| Belarus (BY) | 87 | 87 |
+| Palestinian Territories (PS) | 82 | 85 |
+| Jordan (JO) | 81 | 86 |
+| Oman (OM) | 77 | 78 |
+| Bolivia (BO) | 75 | 77 |
+| Dominican Republic (DO) | 72 | 72 |
+| Canada (CA) | 71 | 690 |
+| Panama (PA) | 71 | 77 |
+| Jamaica (JM) | 71 | 72 |
+| Netherlands (NL) | 68 | 8935 |
+| Kuwait (KW) | 66 | 67 |
+| Bulgaria (BG) | 63 | 11862 |
+| Israel (IL) | 62 | 1282 |
+| Sweden (SE) | 62 | 903 |
+| Costa Rica (CR) | 61 | 61 |
+| Lebanon (LB) | 57 | 57 |
+| Georgia (GE) | 56 | 58 |
+| Nepal (NP) | 55 | 55 |
+| Kyrgyzstan (KG) | 49 | 52 |
+| Spain (ES) | 44 | 775 |
+| Uruguay (UY) | 43 | 43 |
+| Romania (RO) | 41 | 82 |
+| Nigeria (NG) | 38 | 38 |
+| Syria (SY) | 33 | 33 |
+| Australia (AU) | 31 | 792 |
+| Serbia (RS) | 30 | 33 |
+| Armenia (AM) | 30 | 30 |
+| Kosovo (XK) | 29 | 31 |
+| Nicaragua (NI) | 27 | 29 |
+| Portugal (PT) | 27 | 27 |
+| Bahrain (BH) | 25 | 27 |
+| Hungary (HU) | 24 | 26 |
+| Honduras (HN) | 24 | 25 |
+| Libya (LY) | 22 | 22 |
+| Moldova (MD) | 21 | 26 |
+| El Salvador (SV) | 21 | 24 |
+| Guatemala (GT) | 21 | 21 |
+| Japan (JP) | 19 | 3458 |
+| Hong Kong SAR China (HK) | 18 | 1529 |
+| Iran (IR) | 18 | 18 |
+| Qatar (QA) | 16 | 750 |
+| Greece (GR) | 16 | 18 |
+| Ireland (IE) | 15 | 180 |
+| Myanmar (Burma) (MM) | 15 | 15 |
+| Trinidad & Tobago (TT) | 14 | 18 |
+| Slovakia (SK) | 14 | 16 |
+| South Korea (KR) | 13 | 797 |
+| Angola (AO) | 13 | 13 |
+| Senegal (SN) | 13 | 13 |
+| Latvia (LV) | 11 | 14 |
 | Croatia (HR) | 11 | 13 |
-| Armenia (AM) | 11 | 11 |
+| Côte d’Ivoire (CI) | 11 | 11 |
+| Tajikistan (TJ) | 10 | 10 |
+| Puerto Rico (PR) | 10 | 10 |
 | Switzerland (CH) | 9 | 1233 |
-| Latvia (LV) | 9 | 12 |
-| Bahrain (BH) | 9 | 11 |
-| Puerto Rico (PR) | 9 | 9 |
-| Finland (FI) | 7 | 379 |
+| Uganda (UG) | 9 | 9 |
+| Barbados (BB) | 9 | 9 |
+| Congo - Brazzaville (CG) | 9 | 9 |
+| Bosnia & Herzegovina (BA) | 9 | 9 |
+| Finland (FI) | 8 | 380 |
+| Brunei (BN) | 8 | 8 |
+| Cambodia (KH) | 8 | 8 |
 | Denmark (DK) | 7 | 14 |
-| Qatar (QA) | 6 | 740 |
-| Libya (LY) | 6 | 6 |
-| Iran (IR) | 6 | 6 |
-| Barbados (BB) | 6 | 6 |
-| Congo - Brazzaville (CG) | 6 | 6 |
-| Bosnia & Herzegovina (BA) | 6 | 6 |
+| Burkina Faso (BF) | 7 | 9 |
+| Tanzania (TZ) | 7 | 7 |
+| Gabon (GA) | 7 | 7 |
+| Estonia (EE) | 6 | 6 |
+| Mongolia (MN) | 6 | 6 |
+| Botswana (BW) | 6 | 6 |
+| Zambia (ZM) | 6 | 6 |
+| Suriname (SR) | 6 | 6 |
+| Seychelles (SC) | 5 | 5 |
+| North Macedonia (MK) | 5 | 5 |
+| Mauritania (MR) | 5 | 5 |
 | Czechia (CZ) | 5 | 5 |
-| Estonia (EE) | 5 | 5 |
 | China (CN) | 4 | 151 |
-| Tajikistan (TJ) | 4 | 4 |
-| Suriname (SR) | 4 | 4 |
-| Senegal (SN) | 4 | 4 |
+| Luxembourg (LU) | 4 | 5 |
+| Benin (BJ) | 4 | 4 |
+| Sri Lanka (LK) | 4 | 4 |
+| Montenegro (ME) | 4 | 4 |
+| Malta (MT) | 4 | 4 |
+| Namibia (NA) | 4 | 4 |
 | Norway (NO) | 4 | 4 |
-| Burkina Faso (BF) | 3 | 5 |
-| Luxembourg (LU) | 3 | 4 |
-| Brunei (BN) | 3 | 3 |
-| Mongolia (MN) | 3 | 3 |
-| Botswana (BW) | 3 | 3 |
+| Slovenia (SI) | 3 | 2138 |
+| Madagascar (MG) | 3 | 3 |
+| Turkmenistan (TM) | 3 | 3 |
+| Somalia (SO) | 3 | 3 |
+| Sierra Leone (SL) | 3 | 3 |
 | St. Lucia (LC) | 3 | 3 |
-| Zambia (ZM) | 3 | 3 |
-| Benin (BJ) | 3 | 3 |
-| Myanmar (Burma) (MM) | 3 | 3 |
-| Côte d’Ivoire (CI) | 3 | 3 |
-| Angola (AO) | 3 | 3 |
-| Gabon (GA) | 3 | 3 |
-| North Macedonia (MK) | 3 | 3 |
 | Bahamas (BS) | 3 | 3 |
-| Slovenia (SI) | 2 | 2137 |
+| Guadeloupe (GP) | 2 | 4 |
 | Austria (AT) | 2 | 4 |
 | Curaçao (CW) | 2 | 4 |
-| Montenegro (ME) | 2 | 2 |
-| Somalia (SO) | 2 | 2 |
-| Cambodia (KH) | 2 | 2 |
+| Guinea-Bissau (GW) | 2 | 2 |
+| Mozambique (MZ) | 2 | 2 |
+| Guyana (GY) | 2 | 2 |
+| Martinique (MQ) | 2 | 2 |
+| Yemen (YE) | 2 | 2 |
+| St. Vincent & Grenadines (VC) | 2 | 2 |
+| Mauritius (MU) | 2 | 2 |
+| Cameroon (CM) | 2 | 2 |
 | Grenada (GD) | 2 | 2 |
 | Belize (BZ) | 2 | 2 |
-| Sierra Leone (SL) | 2 | 2 |
-| Mauritania (MR) | 2 | 2 |
-| Tanzania (TZ) | 2 | 2 |
 | New Zealand (NZ) | 2 | 2 |
 | Cyprus (CY) | 2 | 2 |
-| Malta (MT) | 2 | 2 |
 | Haiti (HT) | 2 | 2 |
-| Guadeloupe (GP) | 1 | 3 |
+| Togo (TG) | 1 | 1 |
+| Laos (LA) | 1 | 1 |
+| Zimbabwe (ZW) | 1 | 1 |
+| Cape Verde (CV) | 1 | 1 |
+| Malawi (MW) | 1 | 1 |
+| Maldives (MV) | 1 | 1 |
+| Réunion (RE) | 1 | 1 |
 | Afghanistan (AF) | 1 | 1 |
 | Isle of Man (IM) | 1 | 1 |
-| Seychelles (SC) | 1 | 1 |
-| Madagascar (MG) | 1 | 1 |
-| Mozambique (MZ) | 1 | 1 |
 | Macao SAR China (MO) | 1 | 1 |
 | Congo - Kinshasa (CD) | 1 | 1 |
-| Cameroon (CM) | 1 | 1 |
-| Namibia (NA) | 1 | 1 |
-| Turkmenistan (TM) | 1 | 1 |
 | Ghana (GH) | 1 | 1 |
 | Bermuda (BM) | 1 | 1 |
-| Guyana (GY) | 1 | 1 |
 | U.S. Virgin Islands (VI) | 1 | 1 |
 | Antigua & Barbuda (AG) | 1 | 1 |
 | Caribbean Netherlands (BQ) | 1 | 1 |
-| Martinique (MQ) | 1 | 1 |
-| Uganda (UG) | 1 | 1 |
 
 ## By ASN
 
 | ASN | IPs | Requests |
 | --- | ---: | ---: |
-| Unknown | 23505 | 135017 |
-| AS45102 Alibaba (US) Technology Co., Ltd. | 3826 | 62698 |
-| AS212238 Datacamp Limited | 74 | 2192 |
-| AS203020 HostRoyale Technologies Pvt Ltd | 72 | 288 |
-| AS60068 Datacamp Limited | 51 | 3876 |
-| AS396982 Google LLC | 42 | 13298 |
-| AS13335 Cloudflare, Inc. | 32 | 218 |
-| AS20473 The Constant Company, LLC | 29 | 198 |
-| AS207990 HostRoyale Technologies Pvt Ltd | 23 | 36 |
-| AS62874 Web2Objects LLC | 21 | 23 |
-| AS18779 EGIHosting | 14 | 16 |
-| AS55286 B2 Net Solutions Inc. | 14 | 15 |
-| AS218785 Tc Datacenter Limited | 11 | 1648 |
+| Unknown | 34806 | 150967 |
+| AS45102 Alibaba (US) Technology Co., Ltd. | 3826 | 62681 |
+| AS203020 HostRoyale Technologies Pvt Ltd | 73 | 302 |
+| AS212238 Datacamp Limited | 67 | 2188 |
+| AS60068 Datacamp Limited | 46 | 3566 |
+| AS396982 Google LLC | 35 | 11613 |
+| AS20473 The Constant Company, LLC | 30 | 204 |
+| AS13335 Cloudflare, Inc. | 24 | 203 |
+| AS207990 HostRoyale Technologies Pvt Ltd | 20 | 31 |
+| AS62874 Web2Objects LLC | 16 | 18 |
+| AS55286 B2 Net Solutions Inc. | 12 | 12 |
+| AS18779 EGIHosting | 11 | 12 |
+| AS218785 Tc Datacenter Limited | 10 | 1560 |
 | AS14061 DigitalOcean, LLC | 9 | 64 |
-| AS48090 Techoff Srv Limited | 8 | 3693 |
-| AS203061 UAB code200 | 7 | 8 |
-| AS34343 Eweka Internet Services B.V. | 4 | 1089 |
-| AS132203 Tencent Building, Kejizhongyi Avenue | 3 | 297 |
-| AS197170 TechTies Inc. | 3 | 93 |
+| AS48090 Techoff Srv Limited | 8 | 3685 |
+| AS203061 UAB code200 | 8 | 9 |
+| AS34343 Eweka Internet Services B.V. | 4 | 1083 |
+| AS197170 TechTies Inc. | 3 | 94 |
 | AS7195 EDGEUNO S.A.S | 2 | 170 |
+| AS132203 Tencent Building, Kejizhongyi Avenue | 2 | 149 |
 | AS216014 BestDC Limited | 2 | 66 |
-| AS16276 OVH SAS | 2 | 44 |
-| AS396356 Latitude.sh | 2 | 2 |
+| AS16276 OVH SAS | 2 | 41 |
 | AS32934 Facebook, Inc. | 2 | 2 |
-| AS12389 Rostelecom | 2 | 2 |
-| AS18403 FPT Telecom Company | 2 | 2 |
-| AS17072 TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V. | 2 | 2 |
 | AS197769 VPS Dedicated LLC | 1 | 2136 |
-| AS208137 Feo Prest SRL | 1 | 626 |
-| AS199457 SolidCore Hosting LTD | 1 | 550 |
+| AS208137 Feo Prest SRL | 1 | 630 |
+| AS199457 SolidCore Hosting LTD | 1 | 552 |
 | AS20326 TeraSwitch Networks Inc. | 1 | 335 |
 | AS16509 Amazon.com, Inc. | 1 | 148 |
 | AS14618 Amazon.com, Inc. | 1 | 66 |
 | AS24940 Hetzner Online GmbH | 1 | 45 |
 | AS218751 Fontaine, LLC | 1 | 43 |
-| AS11878 tzulo, inc. | 1 | 27 |
 | AS403005 Blatant | 1 | 24 |
+| AS11878 tzulo, inc. | 1 | 24 |
 | AS213790 Limited Network LTD | 1 | 10 |
-| AS8075 Microsoft Corporation | 1 | 6 |
+| AS8075 Microsoft Corporation | 1 | 5 |
 | AS150670 WLX Limited | 1 | 4 |
+| AS263009 FORTE TELECOM LTDA. | 1 | 2 |
 | AS12874 Fastweb | 1 | 2 |
 | AS215599 Zkillu SAS | 1 | 2 |
-| AS399979 49.3 Networking LLC | 1 | 1 |
+| AS396356 Latitude.sh | 1 | 1 |
 | AS47890 Unmanaged Ltd | 1 | 1 |
 | AS147049 PacketHub S.A. | 1 | 1 |
 | AS701 Verizon Business | 1 | 1 |
@@ -216,6 +225,7 @@ Requests blocked by restricted file and path WAF rules in the last 30 days: 2781
 | AS29544 Mauritanian Telecommunication Company | 1 | 1 |
 | AS57293 AG Telekom MMC. | 1 | 1 |
 | AS12365 JC LLC Sarkor-Telecom | 1 | 1 |
+| AS12389 Rostelecom | 1 | 1 |
 | AS8953 Orange Romania S.A. | 1 | 1 |
 | AS7029 Windstream Communications LLC | 1 | 1 |
 | AS10620 Telmex Colombia S.A. | 1 | 1 |
@@ -224,6 +234,7 @@ Requests blocked by restricted file and path WAF rules in the last 30 days: 2781
 | AS267085 VERO S.A | 1 | 1 |
 | AS8708 Digi Romania S.A. | 1 | 1 |
 | AS6821 Makedonski Telekom AD-Skopje | 1 | 1 |
+| AS18403 FPT Telecom Company | 1 | 1 |
 | AS263928 JBMNET TELECOM | 1 | 1 |
 | AS8369 Intersvyaz-2 JSC | 1 | 1 |
 | AS28220 Alares Cabo Servicos de Telecomunicacoes S.A. | 1 | 1 |
@@ -232,7 +243,6 @@ Requests blocked by restricted file and path WAF rules in the last 30 days: 2781
 | AS719 Elisa Oyj | 1 | 1 |
 | AS266454 EXPAND TELECOM LTDA | 1 | 1 |
 | AS152918 Liberally Network LLC | 1 | 1 |
-| AS263009 FORTE TELECOM LTDA. | 1 | 1 |
 | AS273058 SOLUCIONES TECNICAS R.V.A C.A | 1 | 1 |
 | AS11562 Net Uno, C.A. | 1 | 1 |
 | AS24164 UNION BROADBAND NETWORK | 1 | 1 |
@@ -240,4 +250,4 @@ Requests blocked by restricted file and path WAF rules in the last 30 days: 2781
 | AS2860 Nos Comunicacoes, S.A. | 1 | 1 |
 | AS979 NetLab Global | 1 | 1 |
 | AS61751 SINTNET-TELECOMUNICACOES E INFORMATICA LTDA | 1 | 1 |
-| AS43612 Company for communications services A1 Makedonija DOOEL Skopje | 1 | 1 |
+| AS17072 TOTAL PLAY TELECOMUNICACIONES, S.A.P.I. DE C.V. | 1 | 1 |
