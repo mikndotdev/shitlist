@@ -1,90 +1,90 @@
 # Mitigated IPs
 
-Requests blocked by restricted file and path WAF rules in the last 30 days: 59141 IPs, 262245 requests.
+Requests blocked by restricted file and path WAF rules in the last 30 days: 59518 IPs, 262206 requests.
 
 ## By country
 
 | Country | IPs | Requests |
 | --- | ---: | ---: |
-| United States (US) | 21687 | 42987 |
-| Brazil (BR) | 5772 | 7243 |
-| Singapore (SG) | 3868 | 65059 |
-| Bangladesh (BD) | 2138 | 2228 |
-| Pakistan (PK) | 1604 | 1631 |
-| United Kingdom (GB) | 1580 | 3012 |
-| Argentina (AR) | 1422 | 1437 |
-| Türkiye (TR) | 1291 | 1304 |
+| United States (US) | 22019 | 43797 |
+| Brazil (BR) | 5772 | 7242 |
+| Singapore (SG) | 3869 | 64952 |
+| Bangladesh (BD) | 2145 | 2236 |
+| Pakistan (PK) | 1612 | 1640 |
+| United Kingdom (GB) | 1588 | 3025 |
+| Argentina (AR) | 1419 | 1434 |
+| Türkiye (TR) | 1297 | 1310 |
 | Iraq (IQ) | 1182 | 1208 |
-| France (FR) | 1037 | 5875 |
-| Germany (DE) | 1002 | 4721 |
-| India (IN) | 982 | 3931 |
-| Venezuela (VE) | 880 | 888 |
-| Colombia (CO) | 792 | 809 |
-| Ukraine (UA) | 739 | 805 |
+| France (FR) | 1052 | 5897 |
+| Germany (DE) | 1020 | 4745 |
+| India (IN) | 983 | 3804 |
+| Venezuela (VE) | 877 | 885 |
+| Colombia (CO) | 794 | 811 |
+| Ukraine (UA) | 747 | 813 |
 | Morocco (MA) | 659 | 659 |
-| Mexico (MX) | 612 | 699 |
-| Belgium (BE) | 606 | 65261 |
-| South Africa (ZA) | 484 | 484 |
-| Indonesia (ID) | 482 | 1831 |
-| Uzbekistan (UZ) | 460 | 497 |
-| Russia (RU) | 415 | 415 |
-| Kenya (KE) | 389 | 414 |
-| Chile (CL) | 325 | 1093 |
+| Mexico (MX) | 610 | 697 |
+| Belgium (BE) | 600 | 64791 |
+| South Africa (ZA) | 485 | 485 |
+| Indonesia (ID) | 483 | 1832 |
+| Uzbekistan (UZ) | 459 | 496 |
+| Russia (RU) | 416 | 416 |
+| Kenya (KE) | 392 | 417 |
+| Chile (CL) | 323 | 1114 |
 | Tunisia (TN) | 318 | 326 |
+| Ecuador (EC) | 317 | 325 |
 | Kazakhstan (KZ) | 317 | 318 |
-| Ecuador (EC) | 316 | 324 |
 | Algeria (DZ) | 309 | 310 |
-| Paraguay (PY) | 304 | 317 |
+| Paraguay (PY) | 306 | 319 |
 | Philippines (PH) | 303 | 305 |
 | Saudi Arabia (SA) | 296 | 298 |
-| Azerbaijan (AZ) | 292 | 295 |
-| Vietnam (VN) | 281 | 281 |
-| United Arab Emirates (AE) | 246 | 262 |
-| Italy (IT) | 245 | 1428 |
-| Peru (PE) | 240 | 247 |
-| Albania (AL) | 234 | 247 |
-| Poland (PL) | 225 | 396 |
-| Malaysia (MY) | 224 | 225 |
+| Azerbaijan (AZ) | 294 | 297 |
+| Vietnam (VN) | 279 | 279 |
+| Italy (IT) | 248 | 1431 |
+| United Arab Emirates (AE) | 247 | 263 |
+| Peru (PE) | 238 | 245 |
+| Albania (AL) | 236 | 250 |
+| Malaysia (MY) | 223 | 224 |
 | Ethiopia (ET) | 212 | 212 |
 | Egypt (EG) | 212 | 212 |
+| Poland (PL) | 205 | 359 |
 | Panama (PA) | 173 | 183 |
 | Bolivia (BO) | 166 | 170 |
 | Palestinian Territories (PS) | 160 | 163 |
-| Thailand (TH) | 152 | 318 |
-| Jordan (JO) | 150 | 155 |
+| Thailand (TH) | 151 | 317 |
+| Jordan (JO) | 151 | 156 |
 | Belarus (BY) | 150 | 150 |
 | Jamaica (JM) | 145 | 148 |
-| Costa Rica (CR) | 139 | 141 |
-| Taiwan (TW) | 129 | 732 |
+| Costa Rica (CR) | 140 | 142 |
+| Taiwan (TW) | 130 | 756 |
 | Oman (OM) | 129 | 130 |
-| Dominican Republic (DO) | 122 | 123 |
-| Kuwait (KW) | 112 | 114 |
-| Lithuania (LT) | 107 | 2565 |
-| Israel (IL) | 100 | 833 |
+| Dominican Republic (DO) | 121 | 122 |
+| Kuwait (KW) | 111 | 113 |
+| Lithuania (LT) | 108 | 2558 |
+| Israel (IL) | 99 | 832 |
 | Kyrgyzstan (KG) | 98 | 101 |
 | Georgia (GE) | 95 | 100 |
 | Nepal (NP) | 91 | 91 |
 | Uruguay (UY) | 90 | 90 |
-| Lebanon (LB) | 87 | 87 |
+| Lebanon (LB) | 88 | 88 |
+| Netherlands (NL) | 83 | 9197 |
 | Canada (CA) | 83 | 118 |
-| Netherlands (NL) | 82 | 9146 |
-| Sweden (SE) | 79 | 929 |
+| Sweden (SE) | 80 | 933 |
 | Spain (ES) | 78 | 566 |
-| Bulgaria (BG) | 76 | 13513 |
+| Bulgaria (BG) | 75 | 13512 |
 | Nigeria (NG) | 56 | 56 |
 | Syria (SY) | 55 | 57 |
 | Kosovo (XK) | 49 | 53 |
 | Armenia (AM) | 48 | 48 |
 | Nicaragua (NI) | 47 | 50 |
 | Japan (JP) | 45 | 2827 |
-| Australia (AU) | 45 | 806 |
-| Romania (RO) | 40 | 283 |
+| Australia (AU) | 44 | 805 |
+| Romania (RO) | 40 | 287 |
 | Bahrain (BH) | 40 | 42 |
 | Libya (LY) | 39 | 39 |
 | Serbia (RS) | 37 | 41 |
 | Guatemala (GT) | 36 | 36 |
-| Honduras (HN) | 34 | 34 |
 | El Salvador (SV) | 33 | 37 |
+| Honduras (HN) | 33 | 33 |
 | Portugal (PT) | 32 | 32 |
 | Moldova (MD) | 29 | 34 |
 | Hungary (HU) | 29 | 33 |
@@ -93,17 +93,17 @@ Requests blocked by restricted file and path WAF rules in the last 30 days: 5914
 | Qatar (QA) | 25 | 515 |
 | Iran (IR) | 25 | 25 |
 | Trinidad & Tobago (TT) | 24 | 28 |
-| Greece (GR) | 23 | 26 |
+| Greece (GR) | 22 | 25 |
 | Angola (AO) | 22 | 22 |
-| Hong Kong SAR China (HK) | 20 | 1382 |
+| Hong Kong SAR China (HK) | 19 | 1092 |
 | Gabon (GA) | 19 | 19 |
 | Uganda (UG) | 18 | 18 |
-| Ireland (IE) | 16 | 133 |
+| Ireland (IE) | 16 | 130 |
 | Côte d’Ivoire (CI) | 16 | 16 |
 | Slovakia (SK) | 15 | 17 |
+| Mongolia (MN) | 15 | 15 |
 | Bosnia & Herzegovina (BA) | 15 | 15 |
 | Tajikistan (TJ) | 14 | 15 |
-| Mongolia (MN) | 14 | 14 |
 | Cambodia (KH) | 14 | 14 |
 | Switzerland (CH) | 11 | 605 |
 | South Korea (KR) | 11 | 551 |
@@ -113,9 +113,9 @@ Requests blocked by restricted file and path WAF rules in the last 30 days: 5914
 | Burkina Faso (BF) | 10 | 12 |
 | Croatia (HR) | 10 | 12 |
 | Brunei (BN) | 10 | 10 |
-| Barbados (BB) | 10 | 10 |
 | Czechia (CZ) | 9 | 9 |
 | Suriname (SR) | 9 | 9 |
+| Barbados (BB) | 9 | 9 |
 | Finland (FI) | 8 | 380 |
 | Guyana (GY) | 8 | 8 |
 | Benin (BJ) | 8 | 8 |
@@ -144,7 +144,6 @@ Requests blocked by restricted file and path WAF rules in the last 30 days: 5914
 | Norway (NO) | 4 | 4 |
 | Guadeloupe (GP) | 3 | 5 |
 | Mauritius (MU) | 3 | 3 |
-| Cyprus (CY) | 3 | 3 |
 | São Tomé & Príncipe (ST) | 3 | 3 |
 | Yemen (YE) | 3 | 3 |
 | Madagascar (MG) | 3 | 3 |
@@ -157,6 +156,7 @@ Requests blocked by restricted file and path WAF rules in the last 30 days: 5914
 | Malawi (MW) | 2 | 2 |
 | Papua New Guinea (PG) | 2 | 2 |
 | Congo - Kinshasa (CD) | 2 | 2 |
+| Cyprus (CY) | 2 | 2 |
 | Guinea-Bissau (GW) | 2 | 2 |
 | Mozambique (MZ) | 2 | 2 |
 | St. Vincent & Grenadines (VC) | 2 | 2 |
@@ -185,10 +185,9 @@ Requests blocked by restricted file and path WAF rules in the last 30 days: 5914
 | Ghana (GH) | 1 | 1 |
 | Bermuda (BM) | 1 | 1 |
 | U.S. Virgin Islands (VI) | 1 | 1 |
-| Caribbean Netherlands (BQ) | 1 | 1 |
 
 ## By ASN
 
 | ASN | IPs | Requests |
 | --- | ---: | ---: |
-| Unknown | 59141 | 262245 |
+| Unknown | 59518 | 262206 |
