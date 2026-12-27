@@ -1,90 +1,90 @@
 # Mitigated IPs
 
-Requests blocked by restricted file and path WAF rules in the last 30 days: 175346 IPs, 338243 requests.
+Requests blocked by restricted file and path WAF rules in the last 30 days: 175556 IPs, 337642 requests.
 
 ## By country
 
 | Country | IPs | Requests |
 | --- | ---: | ---: |
-| Brazil (BR) | 32548 | 35280 |
-| United States (US) | 28553 | 54412 |
-| Bangladesh (BD) | 8599 | 9876 |
-| Pakistan (PK) | 7544 | 7909 |
-| Argentina (AR) | 6885 | 7159 |
-| Türkiye (TR) | 5753 | 5974 |
-| Iraq (IQ) | 4684 | 5021 |
-| India (IN) | 4502 | 7594 |
-| Singapore (SG) | 3926 | 53657 |
-| Colombia (CO) | 3796 | 4013 |
+| Brazil (BR) | 32566 | 35301 |
+| United States (US) | 28658 | 54602 |
+| Bangladesh (BD) | 8601 | 9882 |
+| Pakistan (PK) | 7546 | 7911 |
+| Argentina (AR) | 6890 | 7166 |
+| Türkiye (TR) | 5755 | 5976 |
+| Iraq (IQ) | 4685 | 5022 |
+| India (IN) | 4504 | 7596 |
+| Singapore (SG) | 3927 | 53653 |
+| Colombia (CO) | 3797 | 4014 |
 | Venezuela (VE) | 3638 | 3881 |
-| Morocco (MA) | 3346 | 3377 |
-| Mexico (MX) | 3230 | 3346 |
-| Indonesia (ID) | 3014 | 4234 |
-| South Africa (ZA) | 2721 | 3029 |
+| Morocco (MA) | 3348 | 3379 |
+| Mexico (MX) | 3233 | 3349 |
+| Indonesia (ID) | 3015 | 4235 |
+| South Africa (ZA) | 2721 | 3027 |
 | Paraguay (PY) | 2271 | 2750 |
-| United Kingdom (GB) | 2240 | 3090 |
-| Ukraine (UA) | 2208 | 2482 |
-| Saudi Arabia (SA) | 1975 | 2012 |
-| Tunisia (TN) | 1765 | 1796 |
-| Russia (RU) | 1724 | 1753 |
-| Uzbekistan (UZ) | 1708 | 2198 |
-| Philippines (PH) | 1696 | 1746 |
+| United Kingdom (GB) | 2252 | 3125 |
+| Ukraine (UA) | 2213 | 2488 |
+| Saudi Arabia (SA) | 1977 | 2014 |
+| Tunisia (TN) | 1766 | 1797 |
+| Russia (RU) | 1725 | 1754 |
+| Uzbekistan (UZ) | 1709 | 2200 |
+| Philippines (PH) | 1698 | 1748 |
 | Kenya (KE) | 1695 | 2114 |
-| Ecuador (EC) | 1640 | 1717 |
+| Ecuador (EC) | 1642 | 1719 |
 | Kazakhstan (KZ) | 1585 | 1628 |
 | Chile (CL) | 1544 | 1887 |
-| Germany (DE) | 1523 | 4508 |
-| France (FR) | 1445 | 5158 |
+| Germany (DE) | 1532 | 4525 |
+| France (FR) | 1451 | 5173 |
 | Algeria (DZ) | 1275 | 1283 |
-| Azerbaijan (AZ) | 1147 | 1179 |
-| United Arab Emirates (AE) | 1124 | 1256 |
+| Azerbaijan (AZ) | 1149 | 1181 |
+| United Arab Emirates (AE) | 1125 | 1257 |
 | Peru (PE) | 1044 | 1083 |
 | Vietnam (VN) | 1001 | 1023 |
 | Malaysia (MY) | 974 | 990 |
 | Ethiopia (ET) | 947 | 977 |
 | Bolivia (BO) | 834 | 870 |
-| Albania (AL) | 829 | 929 |
+| Albania (AL) | 830 | 930 |
 | Belarus (BY) | 828 | 840 |
 | Egypt (EG) | 825 | 831 |
 | Jordan (JO) | 665 | 692 |
-| Oman (OM) | 607 | 626 |
+| Oman (OM) | 608 | 627 |
 | Dominican Republic (DO) | 606 | 635 |
-| Kuwait (KW) | 600 | 613 |
+| Kuwait (KW) | 601 | 614 |
 | Palestinian Territories (PS) | 591 | 605 |
 | Israel (IL) | 573 | 1081 |
 | Panama (PA) | 569 | 597 |
-| Thailand (TH) | 540 | 568 |
+| Thailand (TH) | 541 | 569 |
 | Jamaica (JM) | 527 | 584 |
-| Uruguay (UY) | 492 | 495 |
+| Uruguay (UY) | 493 | 496 |
 | Costa Rica (CR) | 486 | 509 |
-| Belgium (BE) | 463 | 30170 |
-| Nigeria (NG) | 456 | 463 |
+| Belgium (BE) | 460 | 29479 |
+| Nigeria (NG) | 457 | 464 |
 | Taiwan (TW) | 450 | 542 |
-| Italy (IT) | 437 | 2531 |
+| Italy (IT) | 437 | 2530 |
 | Kyrgyzstan (KG) | 419 | 440 |
 | Georgia (GE) | 406 | 444 |
-| Spain (ES) | 383 | 1131 |
-| Poland (PL) | 377 | 800 |
+| Spain (ES) | 385 | 1137 |
+| Poland (PL) | 381 | 803 |
 | Nepal (NP) | 345 | 362 |
 | Canada (CA) | 344 | 944 |
 | Lebanon (LB) | 337 | 357 |
 | Syria (SY) | 260 | 282 |
-| Japan (JP) | 241 | 1709 |
-| Netherlands (NL) | 201 | 8082 |
-| Bulgaria (BG) | 200 | 13708 |
+| Japan (JP) | 243 | 1717 |
+| Netherlands (NL) | 204 | 7855 |
+| Bulgaria (BG) | 201 | 13708 |
 | Bahrain (BH) | 196 | 201 |
 | Armenia (AM) | 186 | 203 |
 | Libya (LY) | 182 | 190 |
 | Kosovo (XK) | 178 | 193 |
 | Senegal (SN) | 165 | 166 |
-| Australia (AU) | 146 | 712 |
+| Australia (AU) | 146 | 714 |
 | Nicaragua (NI) | 140 | 155 |
 | Honduras (HN) | 140 | 147 |
-| Lithuania (LT) | 131 | 1818 |
+| Lithuania (LT) | 131 | 1785 |
 | Angola (AO) | 130 | 132 |
 | Ireland (IE) | 129 | 316 |
-| Côte d’Ivoire (CI) | 119 | 123 |
-| Sweden (SE) | 113 | 829 |
+| Côte d’Ivoire (CI) | 120 | 124 |
+| Sweden (SE) | 114 | 830 |
 | Guatemala (GT) | 112 | 129 |
 | Iran (IR) | 110 | 110 |
 | Gabon (GA) | 108 | 109 |
@@ -94,7 +94,7 @@ Requests blocked by restricted file and path WAF rules in the last 30 days: 1753
 | Hungary (HU) | 100 | 280 |
 | Moldova (MD) | 85 | 90 |
 | El Salvador (SV) | 83 | 88 |
-| Bosnia & Herzegovina (BA) | 82 | 82 |
+| Bosnia & Herzegovina (BA) | 83 | 83 |
 | Switzerland (CH) | 79 | 530 |
 | Greece (GR) | 77 | 124 |
 | Cambodia (KH) | 72 | 75 |
@@ -102,12 +102,12 @@ Requests blocked by restricted file and path WAF rules in the last 30 days: 1753
 | Qatar (QA) | 69 | 560 |
 | Mongolia (MN) | 69 | 69 |
 | Suriname (SR) | 67 | 69 |
-| Romania (RO) | 64 | 303 |
+| Romania (RO) | 65 | 304 |
 | Uganda (UG) | 64 | 66 |
 | Tajikistan (TJ) | 59 | 62 |
 | Estonia (EE) | 53 | 276 |
+| China (CN) | 51 | 351 |
 | Togo (TG) | 51 | 52 |
-| China (CN) | 50 | 350 |
 | Portugal (PT) | 49 | 51 |
 | Congo - Brazzaville (CG) | 48 | 49 |
 | Norway (NO) | 47 | 274 |
@@ -116,8 +116,8 @@ Requests blocked by restricted file and path WAF rules in the last 30 days: 1753
 | Finland (FI) | 41 | 423 |
 | Guyana (GY) | 39 | 39 |
 | Seychelles (SC) | 37 | 39 |
+| Hong Kong SAR China (HK) | 36 | 1836 |
 | Botswana (BW) | 36 | 36 |
-| Hong Kong SAR China (HK) | 35 | 1835 |
 | Benin (BJ) | 35 | 35 |
 | South Korea (KR) | 33 | 538 |
 | Czechia (CZ) | 32 | 114 |
@@ -163,7 +163,7 @@ Requests blocked by restricted file and path WAF rules in the last 30 days: 1753
 | Gambia (GM) | 8 | 8 |
 | Belize (BZ) | 8 | 8 |
 | Haiti (HT) | 8 | 8 |
-| Slovenia (SI) | 7 | 919 |
+| Slovenia (SI) | 7 | 921 |
 | Guadeloupe (GP) | 7 | 9 |
 | Grenada (GD) | 7 | 8 |
 | Curaçao (CW) | 6 | 8 |
@@ -213,4 +213,4 @@ Requests blocked by restricted file and path WAF rules in the last 30 days: 1753
 
 | ASN | IPs | Requests |
 | --- | ---: | ---: |
-| Unknown | 175346 | 338243 |
+| Unknown | 175556 | 337642 |
