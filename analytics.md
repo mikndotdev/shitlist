@@ -1,20 +1,20 @@
 # Mitigated IPs
 
-Requests blocked by restricted file and path WAF rules in the last 30 days: 175473 IPs, 335411 requests.
+Requests blocked by restricted file and path WAF rules in the last 30 days: 175368 IPs, 334707 requests.
 
 ## By country
 
 | Country | IPs | Requests |
 | --- | ---: | ---: |
-| Brazil (BR) | 32565 | 35300 |
-| United States (US) | 28596 | 54218 |
+| Brazil (BR) | 32566 | 35301 |
+| United States (US) | 28508 | 54024 |
 | Bangladesh (BD) | 8601 | 9882 |
 | Pakistan (PK) | 7546 | 7911 |
 | Argentina (AR) | 6890 | 7166 |
 | Türkiye (TR) | 5755 | 5976 |
 | Iraq (IQ) | 4685 | 5022 |
 | India (IN) | 4504 | 7596 |
-| Singapore (SG) | 3926 | 52836 |
+| Singapore (SG) | 3925 | 52718 |
 | Colombia (CO) | 3797 | 4014 |
 | Venezuela (VE) | 3638 | 3881 |
 | Morocco (MA) | 3348 | 3379 |
@@ -22,7 +22,7 @@ Requests blocked by restricted file and path WAF rules in the last 30 days: 1754
 | Indonesia (ID) | 3015 | 4216 |
 | South Africa (ZA) | 2721 | 3027 |
 | Paraguay (PY) | 2271 | 2750 |
-| United Kingdom (GB) | 2251 | 3121 |
+| United Kingdom (GB) | 2244 | 3085 |
 | Ukraine (UA) | 2213 | 2488 |
 | Saudi Arabia (SA) | 1977 | 2014 |
 | Tunisia (TN) | 1766 | 1797 |
@@ -33,8 +33,8 @@ Requests blocked by restricted file and path WAF rules in the last 30 days: 1754
 | Ecuador (EC) | 1642 | 1719 |
 | Kazakhstan (KZ) | 1585 | 1628 |
 | Chile (CL) | 1544 | 1887 |
-| Germany (DE) | 1531 | 4523 |
-| France (FR) | 1443 | 5150 |
+| Germany (DE) | 1530 | 4515 |
+| France (FR) | 1438 | 5128 |
 | Algeria (DZ) | 1275 | 1283 |
 | Azerbaijan (AZ) | 1149 | 1181 |
 | United Arab Emirates (AE) | 1125 | 1257 |
@@ -57,8 +57,8 @@ Requests blocked by restricted file and path WAF rules in the last 30 days: 1754
 | Jamaica (JM) | 527 | 584 |
 | Uruguay (UY) | 493 | 496 |
 | Costa Rica (CR) | 486 | 509 |
-| Belgium (BE) | 459 | 29477 |
 | Nigeria (NG) | 457 | 464 |
+| Belgium (BE) | 455 | 29448 |
 | Taiwan (TW) | 450 | 542 |
 | Italy (IT) | 437 | 2530 |
 | Kyrgyzstan (KG) | 419 | 440 |
@@ -69,8 +69,8 @@ Requests blocked by restricted file and path WAF rules in the last 30 days: 1754
 | Canada (CA) | 344 | 944 |
 | Lebanon (LB) | 337 | 357 |
 | Syria (SY) | 260 | 282 |
-| Japan (JP) | 243 | 1717 |
-| Netherlands (NL) | 200 | 7647 |
+| Japan (JP) | 243 | 1716 |
+| Netherlands (NL) | 200 | 7576 |
 | Bulgaria (BG) | 198 | 12961 |
 | Bahrain (BH) | 196 | 201 |
 | Armenia (AM) | 186 | 203 |
@@ -80,7 +80,7 @@ Requests blocked by restricted file and path WAF rules in the last 30 days: 1754
 | Australia (AU) | 146 | 714 |
 | Nicaragua (NI) | 140 | 155 |
 | Honduras (HN) | 140 | 147 |
-| Lithuania (LT) | 131 | 1765 |
+| Lithuania (LT) | 131 | 1737 |
 | Angola (AO) | 130 | 132 |
 | Ireland (IE) | 129 | 316 |
 | Côte d’Ivoire (CI) | 120 | 124 |
@@ -102,7 +102,7 @@ Requests blocked by restricted file and path WAF rules in the last 30 days: 1754
 | Qatar (QA) | 69 | 560 |
 | Mongolia (MN) | 69 | 69 |
 | Suriname (SR) | 67 | 69 |
-| Romania (RO) | 65 | 304 |
+| Romania (RO) | 65 | 303 |
 | Uganda (UG) | 64 | 66 |
 | Tajikistan (TJ) | 59 | 62 |
 | Estonia (EE) | 53 | 276 |
@@ -113,10 +113,10 @@ Requests blocked by restricted file and path WAF rules in the last 30 days: 1754
 | Norway (NO) | 47 | 274 |
 | Mali (ML) | 43 | 45 |
 | Tanzania (TZ) | 42 | 42 |
-| Finland (FI) | 41 | 423 |
+| Finland (FI) | 41 | 401 |
 | Guyana (GY) | 39 | 39 |
 | Seychelles (SC) | 37 | 39 |
-| Hong Kong SAR China (HK) | 36 | 1833 |
+| Hong Kong SAR China (HK) | 36 | 1836 |
 | Botswana (BW) | 36 | 36 |
 | Benin (BJ) | 35 | 35 |
 | South Korea (KR) | 33 | 538 |
@@ -163,7 +163,7 @@ Requests blocked by restricted file and path WAF rules in the last 30 days: 1754
 | Gambia (GM) | 8 | 8 |
 | Belize (BZ) | 8 | 8 |
 | Haiti (HT) | 8 | 8 |
-| Slovenia (SI) | 7 | 921 |
+| Slovenia (SI) | 7 | 743 |
 | Guadeloupe (GP) | 7 | 9 |
 | Grenada (GD) | 7 | 8 |
 | Curaçao (CW) | 6 | 8 |
@@ -213,4 +213,4 @@ Requests blocked by restricted file and path WAF rules in the last 30 days: 1754
 
 | ASN | IPs | Requests |
 | --- | ---: | ---: |
-| Unknown | 175473 | 335411 |
+| Unknown | 175368 | 334707 |
