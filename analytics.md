@@ -1,29 +1,29 @@
 # Mitigated IPs
 
-Requests blocked by restricted file and path WAF rules in the last 30 days: 173962 IPs, 312796 requests.
+Requests blocked by restricted file and path WAF rules in the last 30 days: 173861 IPs, 308763 requests.
 
 ## By country
 
 | Country | IPs | Requests |
 | --- | ---: | ---: |
-| Brazil (BR) | 32565 | 35300 |
-| United States (US) | 27429 | 50935 |
+| Brazil (BR) | 32566 | 35301 |
+| United States (US) | 27364 | 50770 |
 | Bangladesh (BD) | 8601 | 9882 |
 | Pakistan (PK) | 7546 | 7911 |
 | Argentina (AR) | 6890 | 7166 |
 | Türkiye (TR) | 5755 | 5976 |
 | Iraq (IQ) | 4685 | 5022 |
-| India (IN) | 4503 | 7595 |
-| Singapore (SG) | 3925 | 40906 |
-| Colombia (CO) | 3797 | 4014 |
+| India (IN) | 4504 | 7596 |
+| Singapore (SG) | 3924 | 38090 |
+| Colombia (CO) | 3796 | 4013 |
 | Venezuela (VE) | 3638 | 3881 |
 | Morocco (MA) | 3348 | 3379 |
-| Mexico (MX) | 3227 | 3327 |
+| Mexico (MX) | 3225 | 3325 |
 | Indonesia (ID) | 3015 | 4216 |
 | South Africa (ZA) | 2721 | 3027 |
 | Paraguay (PY) | 2271 | 2750 |
-| Ukraine (UA) | 2209 | 2483 |
-| United Kingdom (GB) | 2153 | 2929 |
+| Ukraine (UA) | 2205 | 2477 |
+| United Kingdom (GB) | 2147 | 2919 |
 | Saudi Arabia (SA) | 1977 | 2014 |
 | Tunisia (TN) | 1766 | 1797 |
 | Russia (RU) | 1725 | 1754 |
@@ -33,17 +33,17 @@ Requests blocked by restricted file and path WAF rules in the last 30 days: 1739
 | Ecuador (EC) | 1642 | 1719 |
 | Kazakhstan (KZ) | 1585 | 1628 |
 | Chile (CL) | 1543 | 1642 |
-| Germany (DE) | 1469 | 4175 |
-| France (FR) | 1371 | 4482 |
+| Germany (DE) | 1467 | 4171 |
+| France (FR) | 1365 | 4474 |
 | Algeria (DZ) | 1275 | 1283 |
 | Azerbaijan (AZ) | 1149 | 1181 |
 | United Arab Emirates (AE) | 1125 | 1257 |
 | Peru (PE) | 1044 | 1083 |
 | Vietnam (VN) | 1001 | 1023 |
-| Malaysia (MY) | 973 | 989 |
+| Malaysia (MY) | 974 | 990 |
 | Ethiopia (ET) | 947 | 977 |
 | Bolivia (BO) | 834 | 870 |
-| Albania (AL) | 830 | 930 |
+| Albania (AL) | 830 | 929 |
 | Belarus (BY) | 828 | 840 |
 | Egypt (EG) | 825 | 831 |
 | Jordan (JO) | 665 | 692 |
@@ -58,21 +58,21 @@ Requests blocked by restricted file and path WAF rules in the last 30 days: 1739
 | Uruguay (UY) | 493 | 496 |
 | Costa Rica (CR) | 486 | 509 |
 | Nigeria (NG) | 457 | 464 |
-| Taiwan (TW) | 450 | 542 |
-| Italy (IT) | 430 | 2272 |
+| Taiwan (TW) | 450 | 540 |
+| Italy (IT) | 430 | 2271 |
 | Kyrgyzstan (KG) | 419 | 440 |
 | Georgia (GE) | 406 | 444 |
 | Spain (ES) | 385 | 1137 |
-| Belgium (BE) | 384 | 27176 |
 | Poland (PL) | 381 | 801 |
+| Belgium (BE) | 380 | 26910 |
 | Nepal (NP) | 345 | 362 |
-| Canada (CA) | 344 | 944 |
+| Canada (CA) | 339 | 939 |
 | Lebanon (LB) | 337 | 357 |
 | Syria (SY) | 260 | 282 |
 | Japan (JP) | 240 | 912 |
-| Bulgaria (BG) | 198 | 12351 |
+| Bulgaria (BG) | 198 | 12232 |
 | Bahrain (BH) | 196 | 201 |
-| Netherlands (NL) | 195 | 6888 |
+| Netherlands (NL) | 191 | 6292 |
 | Armenia (AM) | 186 | 203 |
 | Libya (LY) | 182 | 190 |
 | Kosovo (XK) | 178 | 193 |
@@ -80,11 +80,11 @@ Requests blocked by restricted file and path WAF rules in the last 30 days: 1739
 | Australia (AU) | 145 | 713 |
 | Nicaragua (NI) | 140 | 155 |
 | Honduras (HN) | 140 | 147 |
-| Lithuania (LT) | 130 | 1549 |
 | Angola (AO) | 130 | 132 |
+| Lithuania (LT) | 129 | 1515 |
 | Ireland (IE) | 129 | 316 |
 | Côte d’Ivoire (CI) | 120 | 124 |
-| Guatemala (GT) | 112 | 129 |
+| Guatemala (GT) | 111 | 128 |
 | Sweden (SE) | 110 | 823 |
 | Iran (IR) | 110 | 110 |
 | Gabon (GA) | 108 | 109 |
@@ -116,7 +116,7 @@ Requests blocked by restricted file and path WAF rules in the last 30 days: 1739
 | Finland (FI) | 41 | 379 |
 | Guyana (GY) | 39 | 39 |
 | Seychelles (SC) | 37 | 39 |
-| Hong Kong SAR China (HK) | 36 | 1773 |
+| Hong Kong SAR China (HK) | 36 | 1776 |
 | Botswana (BW) | 36 | 36 |
 | Benin (BJ) | 35 | 35 |
 | South Korea (KR) | 33 | 538 |
@@ -129,9 +129,9 @@ Requests blocked by restricted file and path WAF rules in the last 30 days: 1739
 | Mauritania (MR) | 29 | 30 |
 | Brunei (BN) | 28 | 31 |
 | Laos (LA) | 28 | 29 |
-| Puerto Rico (PR) | 27 | 27 |
 | Montenegro (ME) | 26 | 26 |
 | Sri Lanka (LK) | 25 | 26 |
+| Puerto Rico (PR) | 25 | 25 |
 | Austria (AT) | 24 | 80 |
 | Mauritius (MU) | 23 | 24 |
 | Mozambique (MZ) | 23 | 23 |
@@ -213,4 +213,4 @@ Requests blocked by restricted file and path WAF rules in the last 30 days: 1739
 
 | ASN | IPs | Requests |
 | --- | ---: | ---: |
-| Unknown | 173962 | 312796 |
+| Unknown | 173861 | 308763 |
