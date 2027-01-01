@@ -1,20 +1,20 @@
 # Mitigated IPs
 
-Requests blocked by restricted file and path WAF rules in the last 30 days: 173758 IPs, 306122 requests.
+Requests blocked by restricted file and path WAF rules in the last 30 days: 173653 IPs, 300331 requests.
 
 ## By country
 
 | Country | IPs | Requests |
 | --- | ---: | ---: |
-| Brazil (BR) | 32564 | 35299 |
-| United States (US) | 27304 | 50608 |
+| Brazil (BR) | 32564 | 35298 |
+| United States (US) | 27246 | 50467 |
 | Bangladesh (BD) | 8601 | 9881 |
 | Pakistan (PK) | 7546 | 7911 |
 | Argentina (AR) | 6890 | 7166 |
 | Türkiye (TR) | 5755 | 5976 |
 | Iraq (IQ) | 4685 | 5022 |
-| India (IN) | 4502 | 7594 |
-| Singapore (SG) | 3922 | 36953 |
+| India (IN) | 4503 | 7595 |
+| Singapore (SG) | 3920 | 33891 |
 | Colombia (CO) | 3796 | 4013 |
 | Venezuela (VE) | 3638 | 3881 |
 | Morocco (MA) | 3348 | 3379 |
@@ -22,8 +22,8 @@ Requests blocked by restricted file and path WAF rules in the last 30 days: 1737
 | Indonesia (ID) | 3015 | 4216 |
 | South Africa (ZA) | 2721 | 3028 |
 | Paraguay (PY) | 2271 | 2750 |
-| Ukraine (UA) | 2205 | 2477 |
-| United Kingdom (GB) | 2137 | 2905 |
+| Ukraine (UA) | 2204 | 2474 |
+| United Kingdom (GB) | 2134 | 2879 |
 | Saudi Arabia (SA) | 1977 | 2014 |
 | Tunisia (TN) | 1766 | 1797 |
 | Russia (RU) | 1725 | 1754 |
@@ -33,14 +33,14 @@ Requests blocked by restricted file and path WAF rules in the last 30 days: 1737
 | Ecuador (EC) | 1641 | 1718 |
 | Kazakhstan (KZ) | 1585 | 1628 |
 | Chile (CL) | 1535 | 1620 |
-| Germany (DE) | 1463 | 4161 |
-| France (FR) | 1364 | 4471 |
+| Germany (DE) | 1434 | 4089 |
+| France (FR) | 1363 | 4469 |
 | Algeria (DZ) | 1275 | 1283 |
 | Azerbaijan (AZ) | 1149 | 1181 |
 | United Arab Emirates (AE) | 1125 | 1257 |
 | Peru (PE) | 1044 | 1083 |
 | Vietnam (VN) | 1001 | 1023 |
-| Malaysia (MY) | 973 | 989 |
+| Malaysia (MY) | 974 | 990 |
 | Ethiopia (ET) | 947 | 977 |
 | Bolivia (BO) | 834 | 870 |
 | Albania (AL) | 830 | 929 |
@@ -59,20 +59,20 @@ Requests blocked by restricted file and path WAF rules in the last 30 days: 1737
 | Costa Rica (CR) | 486 | 509 |
 | Nigeria (NG) | 457 | 464 |
 | Taiwan (TW) | 450 | 540 |
-| Italy (IT) | 429 | 2269 |
+| Italy (IT) | 427 | 2267 |
 | Kyrgyzstan (KG) | 419 | 440 |
 | Georgia (GE) | 406 | 444 |
 | Spain (ES) | 385 | 1137 |
-| Poland (PL) | 381 | 801 |
-| Belgium (BE) | 375 | 26282 |
+| Poland (PL) | 381 | 798 |
+| Belgium (BE) | 366 | 24149 |
 | Nepal (NP) | 345 | 362 |
-| Canada (CA) | 338 | 938 |
+| Canada (CA) | 337 | 933 |
 | Lebanon (LB) | 337 | 357 |
 | Syria (SY) | 260 | 282 |
 | Japan (JP) | 240 | 912 |
-| Bulgaria (BG) | 198 | 12233 |
+| Bulgaria (BG) | 198 | 12121 |
 | Bahrain (BH) | 196 | 201 |
-| Netherlands (NL) | 189 | 5644 |
+| Netherlands (NL) | 189 | 5640 |
 | Armenia (AM) | 186 | 203 |
 | Libya (LY) | 182 | 190 |
 | Kosovo (XK) | 177 | 192 |
@@ -82,7 +82,7 @@ Requests blocked by restricted file and path WAF rules in the last 30 days: 1737
 | Honduras (HN) | 140 | 147 |
 | Angola (AO) | 130 | 132 |
 | Ireland (IE) | 129 | 316 |
-| Lithuania (LT) | 128 | 1513 |
+| Lithuania (LT) | 128 | 1462 |
 | Côte d’Ivoire (CI) | 120 | 124 |
 | Guatemala (GT) | 111 | 128 |
 | Sweden (SE) | 110 | 822 |
@@ -113,10 +113,10 @@ Requests blocked by restricted file and path WAF rules in the last 30 days: 1737
 | Norway (NO) | 47 | 274 |
 | Mali (ML) | 43 | 45 |
 | Tanzania (TZ) | 42 | 42 |
-| Finland (FI) | 41 | 379 |
+| Finland (FI) | 40 | 378 |
 | Guyana (GY) | 39 | 39 |
 | Seychelles (SC) | 37 | 39 |
-| Hong Kong SAR China (HK) | 36 | 1773 |
+| Hong Kong SAR China (HK) | 36 | 1776 |
 | Botswana (BW) | 36 | 36 |
 | Benin (BJ) | 35 | 35 |
 | South Korea (KR) | 33 | 538 |
@@ -163,7 +163,7 @@ Requests blocked by restricted file and path WAF rules in the last 30 days: 1737
 | Gambia (GM) | 8 | 8 |
 | Belize (BZ) | 8 | 8 |
 | Haiti (HT) | 8 | 8 |
-| Slovenia (SI) | 7 | 564 |
+| Slovenia (SI) | 7 | 386 |
 | Guadeloupe (GP) | 7 | 9 |
 | Grenada (GD) | 7 | 8 |
 | Curaçao (CW) | 6 | 8 |
@@ -213,4 +213,4 @@ Requests blocked by restricted file and path WAF rules in the last 30 days: 1737
 
 | ASN | IPs | Requests |
 | --- | ---: | ---: |
-| Unknown | 173758 | 306122 |
+| Unknown | 173653 | 300331 |
